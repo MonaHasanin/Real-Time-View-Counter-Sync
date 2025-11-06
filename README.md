@@ -10,8 +10,12 @@ License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 == Description ==
+
+
 إضافة (Real-Time View Counter Sync) تقوم بمزامنة عداد المشاهدات في ووردبريس في الوقت الحقيقي بين الموبايل والكمبيوتر بدون تغيير مكان العداد في القالب.
 تم تطويرها بواسطة Mona Galal.
+
+
 
 == Features ==
 * تسجيل المشاهدات بشكل فوري.
